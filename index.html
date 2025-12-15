@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Program</h2>
+    <p>A program that shows if a number is odd or even</p>
+    <input id="inputValue" placeholder="enter the number">
+    <button id="btn">Check</button>
+    <p id="outputValue"></p>
+
+    <script>
+        const inpValue = document.getElementById("inputValue");
+        const btn = document.getElementById("btn");
+        const outpValue = document.getElementById("outputValue");
+
+        btn.addEventListener("click", () => {
+            const inp = Number(inpValue.value);
+            
+            if(inp % 2 === 0) {
+                outpValue.innerHTML="Even Number";
+                outpValue.style.color="green";
+            }
+            else{
+                outpValue.innerHTML="Odd Number";
+                outpValue.style.color="blue";
+            }
+        })
+    </script>
+
+</body>
+</html>
